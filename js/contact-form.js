@@ -1,17 +1,29 @@
-// Submit the contact form in the background (Basin AJAX) and show the result on the page
+// Submit the contact form in the background (Basin AJAX) and show the result in a dialog
 const form = document.querySelector('.contact-form');
-const formStatus = document.querySelector('#form-status');
+const dialog = document.querySelector('#form-dialog');
+const dialogTitle = document.querySelector('#dialog-title');
+const dialogMessage = document.querySelector('#dialog-message');
 const messageField = document.querySelector('#message');
+const closeButton = document.querySelector('.dialog-close');
 
-if (form && formStatus) {
+if (form && dialog && dialogTitle && dialogMessage) {
+  const showDialog = (type, title, text) => {
+    dialog.className = `form-dialog is-${type}`;
+    dialogTitle.textContent = title;
+    dialogMessage.textContent = text;
+    dialog.showModal();
+  };
+
+  if (closeButton) {
+    closeButton.addEventListener('click', () => dialog.close());
+  }
+
   form.addEventListener('submit', async (event) => {
     event.preventDefault();
     if (!form.reportValidity()) return;
 
     const button = form.querySelector('button[type="submit"]');
     button.disabled = true;
-    formStatus.className = 'form-status';
-    formStatus.textContent = 'Sending your message...';
 
     try {
       const response = await fetch(form.action, {
@@ -23,13 +35,17 @@ if (form && formStatus) {
 
       form.reset();
       if (messageField) messageField.dispatchEvent(new Event('input'));
-      formStatus.className = 'form-status is-success';
-      formStatus.textContent =
-        'Thanks! Your message was sent. We will reply to the email address you gave us.';
+      showDialog(
+        'success',
+        'Message sent',
+        'Thanks! We will reply to the email address you gave us.'
+      );
     } catch (error) {
-      formStatus.className = 'form-status is-error';
-      formStatus.textContent =
-        'Sorry, your message could not be sent. Check your connection and try again.';
+      showDialog(
+        'error',
+        'Message not sent',
+        'Sorry, your message could not be sent. Check your connection and try again.'
+      );
     } finally {
       button.disabled = false;
     }

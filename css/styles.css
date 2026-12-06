@@ -279,23 +279,45 @@ main>section.hero {
     padding: var(--s-4);
   }
 }
-/* Contact form submission feedback */
-.form-status {
-  margin-top: 1rem;
-  padding: 0.75rem 1rem;
-  border: 1px solid #0b2a4a;
-  border-radius: 0.5rem;
-  color: #0b2a4a;
+/* Contact form result dialog */
+.form-dialog {
+  position: relative;
+  width: min(28rem, calc(100% - 2rem));
+  padding: 1.5rem 3rem 1.5rem 1.5rem;
+  border: 2px solid #0b2a4a;
+  border-radius: 0.75rem;
   background: #ffffff;
+  color: #0b2a4a;
 }
-.form-status:empty {
-  display: none;
+.form-dialog::backdrop {
+  background: rgba(11, 42, 74, 0.55);
 }
-.form-status.is-success {
-  background: #e6f4ea;
+.form-dialog.is-success {
+  border-color: #1d6b3a;
 }
-.form-status.is-error {
-  color: #5c1010;
+.form-dialog.is-error {
   border-color: #8a1c1c;
-  background: #fdecea;
+}
+.form-dialog h2 {
+  margin: 0 0 0.5rem;
+}
+.form-dialog p {
+  margin: 0;
+}
+.dialog-close {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.75rem;
+  padding: 0.25rem 0.5rem;
+  border: 0;
+  background: none;
+  color: #0b2a4a;
+  font-size: 1.75rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.dialog-close:focus-visible {
+  outline: 3px solid #0b2a4a;
+  outline-offset: 2px;
+  border-radius: 0.25rem;
 }
