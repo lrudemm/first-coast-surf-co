@@ -279,3 +279,23 @@ main>section.hero {
     padding: var(--s-4);
   }
 }
+/* Contact form submission feedback */
+.form-status {
+  margin-top: 1rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid #0b2a4a;
+  border-radius: 0.5rem;
+  color: #0b2a4a;
+  background: #ffffff;
+}
+.form-status:empty {
+  display: none;
+}
+.form-status.is-success {
+  background: #e6f4ea;
+}
+.form-status.is-error {
+  color: #5c1010;
+  border-color: #8a1c1c;
+  background: #fdecea;
+}
