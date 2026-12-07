@@ -18,7 +18,6 @@ The site is for people in Jacksonville who want to learn to surf, rent boards an
 - **Surf Report** (`report.html`): conditions at six local breaks
 - **Events** (`events.html`): WSL watch parties and surf trips
 - **Contact** (`contact.html`): contact and newsletter form
-- **Thanks** (`thanks.html`): a page you can link to after a form submission
 
 ## Run it locally
 
