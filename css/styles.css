@@ -371,3 +371,20 @@ h2,
 h3 {
   color: var(--brand);
 }
+
+/* About page photo: sized to the content column, caption below */
+.about-photo {
+  margin: var(--s-3) 0;
+  max-width: 36rem;
+}
+.about-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.5rem;
+}
+.about-photo figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
