@@ -456,3 +456,12 @@ h3 {
   outline: 3px solid var(--brand);
   outline-offset: 3px;
 }
+
+/* Home page buttons: all the same width, sized for the longest label */
+.cta-list .btn-primary {
+  display: block;
+  width: 13rem;
+  max-width: 100%;
+  text-align: center;
+  box-sizing: border-box;
+}
