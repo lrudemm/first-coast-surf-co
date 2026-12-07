@@ -272,7 +272,7 @@ main>section.hero {
   }
 
   .cards {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
   }
 
   .contact-form {
@@ -320,4 +320,54 @@ main>section.hero {
   outline: 3px solid #0b2a4a;
   outline-offset: 2px;
   border-radius: 0.25rem;
+}
+
+/* Home page hero: captioned photo and link buttons */
+.hero-figure {
+  position: relative;
+  margin: 0 0 1rem;
+}
+.hero-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.hero-figure figcaption {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  margin: 0;
+  padding: 0.5rem 0.75rem;
+  color: #ffffff;
+  font-size: 0.95rem;
+  background: rgba(11, 42, 74, 0.8);
+  border-top-right-radius: 0.5rem;
+}
+.cta-list {
+  justify-content: center;
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+/* Footer separator: a subtle top line in the header's sky color */
+footer {
+  margin-top: var(--s-3);
+  border-top: 1px solid var(--sky);
+}
+
+/* Cards: subtle border to match the contact form */
+.cards li {
+  border: 1px solid var(--sky);
+  border-radius: 0.5rem;
+  padding: var(--s-2);
+}
+
+/* Section headings in the brand blue; the h1 stays in the darker ink color */
+h2,
+h3 {
+  color: var(--brand);
 }
