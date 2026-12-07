@@ -375,7 +375,7 @@ h3 {
 /* About page photo: sized to the content column, caption below */
 .about-photo {
   margin: var(--s-3) 0;
-  max-width: 36rem;
+  max-width: 22rem;
 }
 .about-photo img {
   display: block;
@@ -387,4 +387,62 @@ h3 {
   margin-top: 0.5rem;
   font-size: 0.95rem;
   color: var(--muted);
+}
+
+/* Mobile navigation: hamburger button and collapsible menu */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.nav-toggle {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  width: 2.75rem;
+  height: 2.75rem;
+  margin: 0 auto;
+  padding: 0;
+  border: 2px solid var(--brand);
+  border-radius: 0.5rem;
+  background: #ffffff;
+  cursor: pointer;
+}
+
+.nav-toggle span[aria-hidden="true"] {
+  display: block;
+  width: 1.25rem;
+  height: 2px;
+  background: var(--ink);
+}
+
+.nav-toggle:focus-visible {
+  outline: 3px solid var(--brand);
+  outline-offset: 2px;
+}
+
+/* With JavaScript on, the menu starts hidden on phones and opens from the button */
+.js-nav #primary-nav {
+  display: none;
+}
+
+.js-nav #primary-nav.is-open {
+  display: block;
+}
+
+@media (min-width: 40rem) {
+  .nav-toggle {
+    display: none;
+  }
+
+  #primary-nav,
+  .js-nav #primary-nav {
+    display: block;
+  }
 }
