@@ -5,15 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" href="images/logo-placeholder.png" type="image/png" />
     <script>document.documentElement.classList.add("js-nav");</script>
-    <title>Surf Trips and WSL Watch Parties | First Coast Surf Co.</title>
-    <meta name="description" content="Check the WSL watch party schedule and upcoming organized surf trips from First Coast Surf Co. in Jacksonville, Florida, and sign up for event notifications." />
-    <meta property="og:title" content="Surf Trips and WSL Watch Parties | First Coast Surf Co." />
-    <meta property="og:description" content="Check the WSL watch party schedule and upcoming organized surf trips from First Coast Surf Co. in Jacksonville, Florida, and sign up for event notifications." />
+    <title>Events | First Coast Surf Co., Jacksonville Surf Shop</title>
+    <meta name="description" content="WSL watch parties, upcoming surf trips, and Huguenot Park meetups from First Coast Surf Co. in Jacksonville, Florida." />
+    <meta property="og:title" content="Events | First Coast Surf Co." />
+    <meta property="og:description" content="WSL watch parties, upcoming surf trips, and Huguenot Park meetups from First Coast Surf Co. in Jacksonville, Florida." />
     <meta property="og:image" content="https://lrudemm.github.io/first-coast-surf-co/images/k59_61_Overview.jpg" />
     <meta property="og:url" content="https://lrudemm.github.io/first-coast-surf-co/events.html" />
     <meta property="og:type" content="website" />
     <link rel="stylesheet" href="css/styles.css" />
     <script src="js/nav-toggle.js" defer></script>
+    <script src="js/hawaii-time.js" defer></script>
   </head>
 
   <body>
@@ -50,28 +51,76 @@
       </nav>
     </header>
     <main>
-    <h1>Surf Trips and WSL Watch Parties</h1>
+      <h1>Events</h1>
 
-    <section aria-labelledby="watch-parties">
-      <h2 id="watch-parties">WSL Watch Party Schedule</h2>
-      <h3>WSL Season Finale: Lexus Pipe Masters</h3>
-      <p>
-        Pipeline, Hawaii. Contest window: December 8&ndash;20, 2026.
-        Watch party dates coming soon.
-      </p>
-      <p>
-        Sign up on our <a href="contact.html">contact page</a> to get watch
-        party notifications.
-      </p>
-    </section>
+      <section aria-labelledby="watch">
+        <h2 id="watch">WSL watch parties</h2>
+        <p>
+          We stream the latest WSL contest when the timing is right, and we fire
+          up the grill. Come hang out, watch the world's best surfers, and talk
+          about the waves.
+        </p>
 
-    <section aria-labelledby="trips">
-      <h2 id="trips">Upcoming Organized Surf Trips</h2>
-      <p>
-        Trip dates and details coming soon. Sign up for our newsletter on our
-        <a href="contact.html">contact page</a> to hear first.
-      </p>
-    </section>
+        <ul class="event-cards">
+          <li class="event-card">
+            <h3>Pipe Masters 2026</h3>
+            <dl>
+              <div>
+                <dt>Event</dt>
+                <dd>Lexus Pipe Pro, final stop of the 2026 WSL Championship Tour</dd>
+              </div>
+              <div>
+                <dt>Dates</dt>
+                <dd>December 8 to 20, 2026</dd>
+              </div>
+              <div>
+                <dt>Location</dt>
+                <dd>Banzai Pipeline, Oahu, Hawaii</dd>
+              </div>
+              <div>
+                <dt>Waiting period</dt>
+                <dd>
+                  Set day by day by the WSL, based on conditions. Check the
+                  <a href="https://www.worldsurfleague.com/">World Surf League site</a>
+                  for the latest.
+                </dd>
+              </div>
+              <div>
+                <dt>Local time in Hawaii</dt>
+                <dd><span id="hawaii-time">--:--</span> HST</dd>
+              </div>
+            </dl>
+          </li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="trips">
+        <h2 id="trips">Upcoming trips</h2>
+
+        <h3>El Sunzal, El Salvador</h3>
+        <p>
+          Stay at Casa De Mar, right on the point at the break. Dates to be
+          announced.
+        </p>
+
+        <h3>Pan Dulce, Costa Rica</h3>
+        <p>Dates to be announced.</p>
+      </section>
+
+      <section aria-labelledby="meetups">
+        <h2 id="meetups">Meetups</h2>
+        <p>
+          We hold occasional meetups at Huguenot Park, at the North Jetty.
+        </p>
+      </section>
+
+      <section aria-labelledby="signup">
+        <h2 id="signup">Sign up</h2>
+        <p>
+          <a href="contact.html">Contact us</a> for more details on trips,
+          watch parties, and meetups, or to sign up.
+        </p>
+      </section>
     </main>
     <!-- Footer: contact, hours, copyright -->
     <footer>

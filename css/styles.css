@@ -465,3 +465,47 @@ h3 {
   text-align: center;
   box-sizing: border-box;
 }
+
+
+/* Events page: watch party cards */
+.event-cards {
+  list-style: none;
+  padding: 0;
+  margin: var(--s-3) 0;
+  display: grid;
+  gap: var(--s-2);
+}
+.event-card {
+  border: 1px solid var(--sky);
+  border-left: 6px solid var(--brand);
+  border-radius: 0.5rem;
+  padding: var(--s-2);
+}
+.event-card h3 {
+  margin-top: 0;
+}
+.event-card dl {
+  margin: 0;
+  display: grid;
+  gap: 0.6rem;
+}
+.event-card dl > div {
+  display: grid;
+  gap: 0.15rem;
+}
+.event-card dt {
+  font-weight: bold;
+  color: var(--muted);
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+.event-card dd {
+  margin: 0;
+}
+@media (min-width: 40rem) {
+  .event-card dl > div {
+    grid-template-columns: 11rem 1fr;
+    gap: var(--s-2);
+  }
+}
