@@ -446,3 +446,13 @@ h3 {
     display: block;
   }
 }
+
+/* Logo link to the home page; swap the image src when the new logo is ready */
+.brand-logo {
+  display: inline-block;
+  border-radius: 50%;
+}
+.brand-logo:focus-visible {
+  outline: 3px solid var(--brand);
+  outline-offset: 3px;
+}
